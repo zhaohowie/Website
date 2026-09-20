@@ -232,6 +232,20 @@ export const therapists = [
     ],
   },
   {
+    name: 'Dr. Yin W.',
+    credentials: 'R.Ac.',
+    bio: 'Dr. Yin W. brings more than 30 years of clinical experience in Traditional Chinese Medicine in hospital settings, with a strong foundation in TCM theory and extensive hands-on practice in acupuncture, Chinese internal medicine, therapeutic massage and rehabilitation care. She specializes in acupuncture and integrated TCM therapies to help manage acute and chronic pain, neurological symptoms and a variety of chronic health concerns. Dr. Yin develops an individualized treatment plan for each patient based on their condition, symptoms, constitution and wellness goals — committed to relieving discomfort, improving physical function and supporting overall well-being.',
+    specialties: [
+      'Acupuncture',
+      'Chinese internal medicine',
+      'Therapeutic massage',
+      'Rehabilitation care',
+      'Acute & chronic pain',
+      'Neurological symptoms',
+      'Chronic health concerns',
+    ],
+  },
+  {
     name: 'Joy M.',
     credentials: 'RMT',
     bio: 'A graduate of MaKami College’s 3,000-hour advanced program, Joy delivers relaxing and effective treatments with a warm, attentive approach.',
