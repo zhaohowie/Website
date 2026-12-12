@@ -211,6 +211,9 @@ export const therapists = [
       'Myofascial release',
       'Craniosacral therapy',
       'Osteopathic manual therapy',
+      'TMJ massage',
+      'Fire cupping',
+      'Guasha',
     ],
   },
   {
