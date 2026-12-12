@@ -277,11 +277,12 @@ export const therapists = [
   {
     name: 'Jean R.',
     credentials: 'RMT',
-    bio: 'A MaKami College graduate with 3,000 training hours, Jean provides relaxing and therapeutic treatments tailored to each client.',
+    bio: 'A MaKami College graduate with 3,000 training hours, Jean provides relaxing and therapeutic treatments tailored to each client. She blends relaxation and deep tissue work with hot stone, lymphatic drainage and a soothing hot oil scalp massage, and offers prenatal and postnatal care for expecting and new parents. Attentive and caring in her approach, Jean takes the time to understand each client’s concerns and adjusts her pressure and techniques to keep every session comfortable and effective.',
     specialties: [
       'Relaxation massage',
       'Hot stone',
-      'Dynamic cupping',
+      'Lymphatic drainage',
+      'Hot oil scalp massage',
       'Prenatal / postnatal',
       'Deep tissue & therapeutic massage',
     ],
