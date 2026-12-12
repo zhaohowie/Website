@@ -341,7 +341,6 @@ export const therapists = [
       'Prenatal massage',
       'Sports massage',
       'Pediatric massage',
-      'Hot stone & cupping',
     ],
   },
 ];
