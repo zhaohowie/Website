@@ -330,12 +330,10 @@ export const therapists = [
   {
     name: 'Shekina H.',
     credentials: 'RMT',
-    bio: 'A registered massage therapist trained at MaKami College, Shekina has a strong passion for therapeutic massage and integrates Traditional Chinese Medicine acupressure and Tuina techniques to help clients achieve relaxation and pain relief. Through assisted stretching she helps release joint and muscle tension, and she also incorporates auricular (ear) treatment to support overall health and well-being. An avid skier, climber, swimmer and hiker, she believes a consistent exercise routine is key to lasting physical health.',
+    bio: 'A registered massage therapist trained at MaKami College, Shekina has a strong passion for therapeutic massage and helping clients achieve relaxation and pain relief. Through assisted stretching she helps release joint and muscle tension to support overall health and well-being. An avid skier, climber, swimmer and hiker, she believes a consistent exercise routine is key to lasting physical health.',
     specialties: [
       'Therapeutic massage',
-      'TCM acupressure & Tuina',
       'Assisted stretching',
-      'Auricular treatment',
       'Deep tissue',
       'Relaxation massage',
       'Prenatal massage',
