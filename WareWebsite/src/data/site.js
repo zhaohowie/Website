@@ -97,7 +97,7 @@ export const services = [
       { duration: '45 min', price: 110 },
       { duration: '60 min', price: 140 },
       { duration: '90 min', price: 185 },
-      { duration: '120 min', price: 240 },
+      { duration: '120 min', price: 265 },
     ],
   },
   {
@@ -109,8 +109,8 @@ export const services = [
     prices: [
       { duration: '60 min', price: 140 },
       { duration: '90 min', price: 195 },
-      { duration: '120 min', price: 250 },
-      { duration: '150 min', price: 305 },
+      { duration: '120 min', price: 260 },
+      { duration: '150 min', price: 300 },
     ],
   },
   {
@@ -124,7 +124,7 @@ export const services = [
       { duration: '45 min', price: 105 },
       { duration: '60 min', price: 120 },
       { duration: '90 min', price: 175 },
-      { duration: '120 min', price: 225 },
+      { duration: '120 min', price: 240 },
     ],
   },
   {
@@ -157,16 +157,7 @@ export const services = [
       'A warm oiled scalp treatment that relieves tension and hydrates while massaging the scalp, jawline and neck.',
     prices: [
       { duration: '30 min', price: 80 },
-      { duration: '30 min add-on', price: 75, note: 'starting from' },
     ],
-  },
-  {
-    name: 'Thai Massage',
-    slug: 'thai-massage',
-    featured: false,
-    description:
-      'Assisted stretching and rhythmic compression along energy lines to restore flexibility and flow.',
-    prices: [{ duration: '75 min', price: 145 }],
   },
   {
     name: 'Couples Massage (Same Room)',

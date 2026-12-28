@@ -292,28 +292,6 @@ export const serviceContent = {
     ],
   },
 
-  'thai-massage': {
-    metaTitle: 'Thai Massage in Edmonton (Windermere)',
-    metaDescription:
-      'Traditional Thai massage in Windermere, Edmonton — assisted stretching and rhythmic compression to restore flexibility and energy. Book online today.',
-    intro: [
-      'Thai massage is sometimes called “lazy person’s yoga”: your therapist guides your body through assisted stretches while applying rhythmic compression along energy lines. You stay clothed, and no oil is used.',
-      'It is ideal if you feel stiff and compressed — from sitting, training or travel — and want to leave feeling looser, taller and more energized rather than sleepy.',
-    ],
-    benefits: [
-      'Restores flexibility through assisted stretching',
-      'Energizing rather than sedating',
-      'No oil — you remain in comfortable clothing',
-      'Great for stiffness from desk work or training',
-    ],
-    faqs: [
-      {
-        q: 'What should I wear for Thai massage?',
-        a: 'Comfortable, stretchy clothing you can move in — like what you would wear to a yoga class.',
-      },
-    ],
-  },
-
   'couples-massage': {
     metaTitle: 'Couples Massage in Edmonton (Windermere)',
     metaDescription:
