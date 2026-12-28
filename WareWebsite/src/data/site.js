@@ -220,12 +220,14 @@ export const therapists = [
   {
     name: 'Dr. Maggie Zhao',
     credentials: 'R.Ac. / MOT',
+    female: true,
     bio: 'An Alberta Registered Acupuncturist with a Master’s degree in medical science, Dr. Zhao brings an accepting, caring presence and deep medical knowledge to treating a wide range of health concerns.',
     specialties: ['Acupuncture', 'Manual osteopathy', 'Pain management'],
   },
   {
     name: 'Dr. Yueli W.',
     credentials: 'R.Ac.',
+    female: true,
     bio: 'Raised in a family of medical practitioners in China, Dr. Yueli specializes in pain management, gynecological issues, digestive disorders, stress and insomnia. She is known for dynamic cupping in combination with needles and moxibustion.',
     specialties: [
       'Acupuncture',
@@ -238,6 +240,7 @@ export const therapists = [
   {
     name: 'Dr. Yin W.',
     credentials: 'R.Ac.',
+    female: true,
     bio: 'Dr. Yin W. brings more than 30 years of clinical experience in Traditional Chinese Medicine in hospital settings, with a strong foundation in TCM theory and extensive hands-on practice in acupuncture, Chinese internal medicine, therapeutic massage and rehabilitation care. She specializes in acupuncture and integrated TCM therapies to help manage acute and chronic pain, neurological symptoms and a variety of chronic health concerns. Dr. Yin develops an individualized treatment plan for each patient based on their condition, symptoms, constitution and wellness goals — committed to relieving discomfort, improving physical function and supporting overall well-being.',
     specialties: [
       'Acupuncture',
@@ -252,6 +255,7 @@ export const therapists = [
   {
     name: 'Joy M.',
     credentials: 'RMT',
+    female: true,
     bio: 'A graduate of MaKami College’s 3,000-hour advanced program, Joy delivers relaxing and effective treatments with a warm, attentive approach.',
     specialties: [
       'Swedish massage',
@@ -320,6 +324,7 @@ export const therapists = [
   {
     name: 'Sherry',
     credentials: 'R.Ac.',
+    female: true,
     bio: 'An experienced Registered Acupuncturist with 10 years of clinical practice, Sherry is skilled across a range of Traditional Chinese Medicine techniques — acupuncture, electroacupuncture, cupping and moxibustion. She takes the time to understand each client’s individual needs and tailors her approach to their condition and wellness goals, helping with acute and chronic pain, muscle tension, stress, sleep difficulties and digestive concerns. Her goal is to reduce discomfort, restore balance and support the body’s natural healing process.',
     specialties: [
       'Acupuncture',
@@ -344,6 +349,20 @@ export const therapists = [
       'Prenatal massage',
       'Sports massage',
       'Pediatric massage',
+    ],
+  },
+  {
+    name: 'Merle A.',
+    credentials: 'RMT / MOT',
+    female: true,
+    bio: 'Merle is a registered massage therapist and manual osteopathic therapist (RMT / MOT) who blends hands-on massage with a whole-body osteopathic approach. Rather than treating only the spot that hurts, she looks at how your joints, muscles and soft tissue move together to find the real source of your discomfort, then tailors each treatment to your body — from firm deep tissue and therapeutic work to gentle osteopathic techniques. Caring and attentive, Merle checks in throughout every session and adjusts her pressure and methods to keep you comfortable and getting results.',
+    specialties: [
+      'Deep tissue',
+      'Therapeutic massage',
+      'Osteopathic manual therapy',
+      'Myofascial release',
+      'Relaxation massage',
+      'Prenatal / postnatal',
     ],
   },
 ];
