@@ -110,6 +110,48 @@ const fromPrice = (s) => Math.min(...s.prices.map((p) => p.price));
     </a>
   </section>
 
+  <!-- Popular searches / quick links -->
+  <section class="bg-cream border-y border-sage-200">
+    <div class="mx-auto max-w-6xl px-4 py-16">
+      <p class="text-sm font-semibold tracking-[0.25em] uppercase text-sage-600">Looking for something specific?</p>
+      <h2 class="mt-2 font-display text-3xl md:text-4xl text-sage-900">
+        Find exactly what you need
+      </h2>
+      <p class="mt-4 max-w-2xl text-ink/70">
+        Jump straight to the treatment or service you came for — each page has
+        details, prices and instant online booking.
+      </p>
+      <ul class="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          [
+            { label: 'Massage therapy in Windermere', href: '/services/therapeutic-massage/' },
+            { label: 'Deep tissue massage · south Edmonton', href: '/services/deep-tissue-massage/' },
+            { label: 'Acupuncture in Windermere', href: '/services/acupuncture/' },
+            { label: 'Manual osteopathy', href: '/services/manual-osteopathy/' },
+            { label: 'Lymphatic drainage massage', href: '/services/lymphatic-drainage/' },
+            { label: 'Massage after a car accident (MVA)', href: '/services/mva-treatment/' },
+            { label: 'Prenatal & maternity massage', href: '/services/maternity-massage/' },
+            { label: 'Couples massage (same room)', href: '/services/couples-massage/' },
+            { label: 'Female massage therapists', href: '/female-massage-therapists/' },
+            { label: 'Weekend & Sunday massage', href: '/weekend-massage/' },
+            { label: 'Hot stone & fire cupping', href: '/services/hot-stone-massage/' },
+            { label: 'All services & prices', href: '/services/' },
+          ].map((link) => (
+            <li>
+              <a
+                href={link.href}
+                class="group flex items-center justify-between gap-3 rounded-xl border border-sage-200 bg-white px-5 py-4 text-sm font-medium text-sage-800 shadow-sm transition-all hover:border-sage-300 hover:bg-sage-50 hover:scale-[1.02]"
+              >
+                {link.label}
+                <span class="text-sage-400 transition-transform group-hover:translate-x-1">→</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
   <!-- Why us -->
   <section class="bg-sage-50 border-y border-sage-200">
     <div class="mx-auto max-w-6xl px-4 py-20 grid gap-12 lg:grid-cols-2 lg:items-center">

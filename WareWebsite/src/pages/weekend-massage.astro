@@ -1,0 +1,173 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { site, services } from '../data/site.js';
+
+const metaTitle = 'Weekend & Sunday Massage in Windermere, Edmonton';
+const metaDescription =
+  'Open 7 days a week, 9 AM–9 PM — including Saturday and Sunday. Book weekend and evening massage, acupuncture or osteopathy in Windermere, south Edmonton. Direct billing.';
+
+const popular = services
+  .filter((s) =>
+    ['therapeutic-massage', 'deep-tissue-massage', 'swedish-massage', 'acupuncture', 'hot-stone-massage', 'couples-massage'].includes(s.slug)
+  );
+
+const faqs = [
+  {
+    q: 'Are you open on Sundays?',
+    a: 'Yes — we are open every Sunday from 9 AM to 9 PM, the same as the rest of the week. Saturdays and all weekday evenings are available too.',
+  },
+  {
+    q: 'Can I get a weekend appointment at the last minute?',
+    a: 'We often have same-day and next-day weekend openings, but Saturdays and Sunday afternoons are our busiest times. Booking online a few days ahead gives you the best choice of therapist and time.',
+  },
+  {
+    q: 'Is direct billing available on weekends?',
+    a: 'Yes. Direct billing to most insurance providers works exactly the same on weekends and evenings as it does on weekdays.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+
+<Layout title={metaTitle} description={metaDescription}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  </Fragment>
+
+  <!-- Hero -->
+  <section class="bg-sage-100 border-b border-sage-200">
+    <div class="mx-auto max-w-6xl px-4 py-16 md:py-20">
+      <nav class="text-sm text-sage-700">
+        <a href="/" class="hover:text-sage-900">Home</a>
+        <span class="mx-2 text-sage-400">/</span>
+        <span class="text-sage-900">Weekend &amp; Sunday Massage</span>
+      </nav>
+      <h1 class="mt-6 font-display text-4xl md:text-5xl text-sage-900 text-balance">
+        Weekend &amp; Sunday Massage
+        <span class="block mt-2 text-2xl md:text-3xl text-sage-700">in Windermere, south Edmonton</span>
+      </h1>
+      <p class="mt-6 max-w-2xl text-lg leading-relaxed text-ink/80">
+        Life does not stop on the weekend — and neither do we. Ware Therapeutic
+        Massage &amp; Acupuncture is open <strong>every day of the week, 9 AM to
+        9 PM</strong>, Saturdays and Sundays included, so you can book massage
+        therapy, acupuncture or manual osteopathy around work and family.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-4">
+        <a
+          href={site.bookingUrl}
+          target="_blank"
+          rel="noopener"
+          class="rounded-full bg-sage-600 px-8 py-3.5 font-semibold text-white shadow-sm hover:bg-sage-700 transition-colors"
+        >
+          Book a weekend appointment
+        </a>
+        <a
+          href={`tel:${site.phones[0]}`}
+          class="rounded-full border border-sage-400 px-8 py-3.5 font-semibold text-sage-800 hover:bg-sage-200/60 transition-colors"
+        >
+          Call {site.phones[0]}
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hours -->
+  <section class="mx-auto max-w-6xl px-4 py-14 grid gap-10 lg:grid-cols-[1fr_20rem]">
+    <div>
+      <h2 class="font-display text-2xl md:text-3xl text-sage-900">
+        Evening &amp; weekend hours that fit your schedule
+      </h2>
+      <p class="mt-5 text-lg leading-relaxed text-ink/80">
+        Because we are open from 9 AM right through to 9 PM every single day, you
+        do not have to take time off work for a treatment. Come in after the
+        office on a weekday evening, or make it part of your weekend — a Saturday
+        morning reset or a relaxing Sunday afternoon massage before the week
+        starts again.
+      </p>
+      <p class="mt-4 text-lg leading-relaxed text-ink/80">
+        Every treatment we offer is available on weekends, performed by our
+        registered massage therapists and Alberta Registered Acupuncturists, with
+        direct billing to most insurance providers. Prefer a female therapist?
+        <a href="/female-massage-therapists/" class="font-semibold text-sage-600 hover:text-sage-700">You can request one here.</a>
+      </p>
+    </div>
+    <aside class="rounded-2xl border border-sage-200 bg-white p-7 shadow-sm">
+      <h2 class="font-display text-xl text-sage-900">Opening hours</h2>
+      <table class="mt-4 w-full text-sm">
+        <tbody>
+          {
+            ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'].map((d) => (
+              <tr class="border-t border-sage-100 first:border-t-0">
+                <td class="py-2.5 text-ink/80">{d}</td>
+                <td class="py-2.5 text-right font-semibold text-sage-800">9 AM – 9 PM</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+      <p class="mt-3 text-xs text-ink/60">Open 7 days a week, including holidays unless otherwise posted.</p>
+      <a
+        href={site.bookingUrl}
+        target="_blank"
+        rel="noopener"
+        class="mt-5 block rounded-full bg-sage-600 px-6 py-3 text-center font-semibold text-white hover:bg-sage-700 transition-colors"
+      >
+        Book Now
+      </a>
+    </aside>
+  </section>
+
+  <!-- Popular weekend treatments -->
+  <section class="bg-sage-50 border-y border-sage-200">
+    <div class="mx-auto max-w-6xl px-4 py-16">
+      <h2 class="font-display text-2xl md:text-3xl text-sage-900">
+        Popular weekend treatments
+      </h2>
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-stagger>
+        {
+          popular.map((s) => (
+            <a
+              href={`/services/${s.slug}/`}
+              class="group card-lift rounded-2xl border border-sage-200 bg-white p-7 shadow-sm hover:border-sage-300"
+            >
+              <h3 class="font-display text-xl text-sage-900 group-hover:text-sage-600 transition-colors">
+                {s.name}
+              </h3>
+              <p class="mt-3 text-sm leading-relaxed text-ink/70">{s.description}</p>
+              <p class="mt-5 text-sm font-semibold text-sage-600">View &amp; book →</p>
+            </a>
+          ))
+        }
+      </div>
+      <a href="/services/" class="mt-8 inline-block text-sm font-semibold text-sage-600 hover:text-sage-700">
+        See all services &amp; prices →
+      </a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="mx-auto max-w-3xl px-4 py-16">
+    <h2 class="font-display text-2xl md:text-3xl text-sage-900">Frequently asked questions</h2>
+    <div class="mt-6 space-y-4">
+      {
+        faqs.map((f) => (
+          <details class="group rounded-2xl border border-sage-200 bg-white p-6 shadow-sm">
+            <summary class="cursor-pointer font-semibold text-sage-900 list-none flex justify-between items-center gap-4">
+              {f.q}
+              <span class="text-sage-500 transition-transform group-open:rotate-45 text-xl leading-none">+</span>
+            </summary>
+            <p class="mt-4 leading-relaxed text-ink/80">{f.a}</p>
+          </details>
+        ))
+      }
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,164 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { site, therapists } from '../data/site.js';
+
+const femaleRmts = therapists.filter((t) => t.female);
+
+const metaTitle = 'Female Registered Massage Therapists in Edmonton (Windermere)';
+const metaDescription =
+  'Prefer a female RMT? Our Windermere, south Edmonton clinic has several female registered massage therapists. Request a female therapist when you book online. Direct billing, open 7 days.';
+
+const faqs = [
+  {
+    q: 'Can I request a female massage therapist?',
+    a: 'Yes. When you book online you can choose your therapist, or simply ask for a female registered massage therapist and we will match you with one. If you are not sure who to pick, call us and we will help.',
+  },
+  {
+    q: 'Are treatments with a female RMT covered by insurance?',
+    a: 'Yes — all of our massage therapists are registered (RMT), so their treatments qualify under most extended health plans, and we direct bill most insurance providers for you.',
+  },
+  {
+    q: 'Do female therapists work evenings and weekends?',
+    a: 'We are open 7 days a week, 9 AM to 9 PM, and schedule female therapists across evenings and weekends. Availability changes week to week, so booking ahead is the best way to get the time you want.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+
+<Layout title={metaTitle} description={metaDescription}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  </Fragment>
+
+  <!-- Hero -->
+  <section class="bg-sage-100 border-b border-sage-200">
+    <div class="mx-auto max-w-6xl px-4 py-16 md:py-20">
+      <nav class="text-sm text-sage-700">
+        <a href="/" class="hover:text-sage-900">Home</a>
+        <span class="mx-2 text-sage-400">/</span>
+        <span class="text-sage-900">Female Massage Therapists</span>
+      </nav>
+      <h1 class="mt-6 font-display text-4xl md:text-5xl text-sage-900 text-balance">
+        Female Registered Massage Therapists
+        <span class="block mt-2 text-2xl md:text-3xl text-sage-700">in Windermere, south Edmonton</span>
+      </h1>
+      <p class="mt-6 max-w-2xl text-lg leading-relaxed text-ink/80">
+        Many clients feel most comfortable with a female therapist — and at Ware
+        Therapeutic Massage &amp; Acupuncture you have several to choose from. Each
+        is a registered massage therapist (RMT), so every treatment comes with an
+        insurance receipt and direct billing to most providers.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-4">
+        <a
+          href={site.bookingUrl}
+          target="_blank"
+          rel="noopener"
+          class="rounded-full bg-sage-600 px-8 py-3.5 font-semibold text-white shadow-sm hover:bg-sage-700 transition-colors"
+        >
+          Book with a female therapist
+        </a>
+        <a
+          href={`tel:${site.phones[0]}`}
+          class="rounded-full border border-sage-400 px-8 py-3.5 font-semibold text-sage-800 hover:bg-sage-200/60 transition-colors"
+        >
+          Call {site.phones[0]}
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- How to request -->
+  <section class="mx-auto max-w-3xl px-4 py-14">
+    <h2 class="font-display text-2xl md:text-3xl text-sage-900">How to book a female RMT</h2>
+    <p class="mt-5 text-lg leading-relaxed text-ink/80">
+      When you book online you can pick your therapist by name, or just ask for a
+      female registered massage therapist and we will pair you with one who suits
+      your treatment — whether that is deep tissue, relaxation, prenatal or
+      something more specific. Not sure who to choose? Call us at
+      <a href={`tel:${site.phones[0]}`} class="font-semibold text-sage-600 hover:text-sage-700">{site.phones[0]}</a>
+      and we will help you find the right fit.
+    </p>
+  </section>
+
+  <!-- Therapist cards -->
+  <section class="bg-sage-50 border-y border-sage-200">
+    <div class="mx-auto max-w-6xl px-4 py-16">
+      <h2 class="font-display text-2xl md:text-3xl text-sage-900">
+        Meet our female therapists
+      </h2>
+      <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3" data-stagger>
+        {
+          femaleRmts.map((t) => (
+            <div class="card-lift rounded-2xl border border-sage-200 bg-white p-7 shadow-sm">
+              <div class="flex items-center gap-4">
+                <span class="grid size-14 place-items-center rounded-full bg-sage-100 font-display text-xl text-sage-700">
+                  {t.name.replace('Dr. ', '').charAt(0)}
+                </span>
+                <div>
+                  <h3 class="font-display text-lg text-sage-900">{t.name}</h3>
+                  <p class="text-sm font-semibold text-sage-600">{t.credentials}</p>
+                </div>
+              </div>
+              <p class="mt-4 text-sm leading-relaxed text-ink/70">{t.bio}</p>
+              {t.specialties && t.specialties.length > 0 && (
+                <ul class="mt-4 flex flex-wrap gap-2">
+                  {t.specialties.slice(0, 6).map((s) => (
+                    <li class="rounded-full bg-sage-100 px-3 py-1 text-xs font-medium text-sage-700">
+                      {s}
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          ))
+        }
+      </div>
+      <p class="mt-8 text-sm text-ink/70">
+        Looking for the whole team, including our acupuncturists and male
+        therapists? <a href="/therapists/" class="font-semibold text-sage-600 hover:text-sage-700">Meet all our therapists →</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="mx-auto max-w-3xl px-4 py-16">
+    <h2 class="font-display text-2xl md:text-3xl text-sage-900">Frequently asked questions</h2>
+    <div class="mt-6 space-y-4">
+      {
+        faqs.map((f) => (
+          <details class="group rounded-2xl border border-sage-200 bg-white p-6 shadow-sm">
+            <summary class="cursor-pointer font-semibold text-sage-900 list-none flex justify-between items-center gap-4">
+              {f.q}
+              <span class="text-sage-500 transition-transform group-open:rotate-45 text-xl leading-none">+</span>
+            </summary>
+            <p class="mt-4 leading-relaxed text-ink/80">{f.a}</p>
+          </details>
+        ))
+      }
+    </div>
+
+    <div class="mt-10 rounded-2xl bg-sage-700 p-7 text-cream">
+      <p class="font-display text-xl">Ready to book?</p>
+      <p class="mt-2 text-sage-100">
+        Open 7 days a week, 9 AM–9 PM, with direct billing to most insurers.
+      </p>
+      <a
+        href={site.bookingUrl}
+        target="_blank"
+        rel="noopener"
+        class="mt-5 inline-block rounded-full bg-cream px-6 py-3 font-semibold text-sage-800 hover:bg-white transition-colors"
+      >
+        Book an appointment
+      </a>
+    </div>
+  </section>
+</Layout>

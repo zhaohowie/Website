@@ -199,6 +199,7 @@ export const therapists = [
   {
     name: 'Lijun C.',
     credentials: 'RMT / MOT',
+    female: true,
     bio: 'Born in China, Lijun is a registered massage therapist and manual osteopathic therapist with over 10 years of hands-on experience. She is a master at finding your problem spots — often setting clients on the road to recovery in just a few sessions — and also offers traditional Chinese Tuina massage. Her wide-ranging skill set lets her tailor every treatment to your body’s specific needs.',
     specialties: [
       'Deep tissue',
@@ -277,6 +278,7 @@ export const therapists = [
   {
     name: 'Jean R.',
     credentials: 'RMT',
+    female: true,
     bio: 'A MaKami College graduate with 3,000 training hours, Jean provides relaxing and therapeutic treatments tailored to each client. She blends relaxation and deep tissue work with hot stone, lymphatic drainage and a soothing hot oil scalp massage, and offers prenatal and postnatal care for expecting and new parents. Attentive and caring in her approach, Jean takes the time to understand each client’s concerns and adjusts her pressure and techniques to keep every session comfortable and effective.',
     specialties: [
       'Relaxation massage',
@@ -290,6 +292,7 @@ export const therapists = [
   {
     name: 'Maria F.',
     credentials: 'RMT',
+    female: true,
     bio: 'Maria is a caring and dedicated registered massage therapist with over three years of hands-on experience. She provides personalized treatments built around each client’s comfort level, health goals and areas of concern — adjusting her pressure and techniques to keep every session comfortable and effective. Whether you’re managing muscle tension, everyday stress, discomfort from physical activity, or simply need time to unwind, Maria’s friendly, professional approach helps clients feel relaxed, refreshed and supported throughout their wellness journey.',
     specialties: [
       'Deep tissue',
@@ -302,6 +305,7 @@ export const therapists = [
   {
     name: 'Marivic',
     credentials: 'RMT',
+    female: true,
     bio: 'A graduate of MaKami College with 3,000 hours of professional training, Marivic brings a strong understanding of muscle tension, pain patterns and therapeutic technique to every session. She takes a personalized approach — listening carefully to each client’s concerns and adjusting pressure and technique to their comfort level — to help relieve pain, ease tension, improve mobility and reduce everyday stress. Known for her caring, attentive and professional manner, she creates a welcoming space where every client feels relaxed and well cared for.',
     specialties: [
       'Deep tissue',
@@ -330,6 +334,7 @@ export const therapists = [
   {
     name: 'Shekina H.',
     credentials: 'RMT',
+    female: true,
     bio: 'A registered massage therapist trained at MaKami College, Shekina has a strong passion for therapeutic massage and helping clients achieve relaxation and pain relief. Through assisted stretching she helps release joint and muscle tension to support overall health and well-being. An avid skier, climber, swimmer and hiker, she believes a consistent exercise routine is key to lasting physical health.',
     specialties: [
       'Therapeutic massage',

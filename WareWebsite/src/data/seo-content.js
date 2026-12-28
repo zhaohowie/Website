@@ -33,9 +33,9 @@ export const serviceContent = {
   },
 
   'deep-tissue-massage': {
-    metaTitle: 'Deep Tissue Massage in Edmonton (Windermere)',
+    metaTitle: 'Deep Tissue Massage in Southwest Edmonton (Windermere)',
     metaDescription:
-      'Deep tissue massage in Windermere, Edmonton for chronic pain and stubborn muscle tension. RMT treatments with direct billing. Book online — open 7 days.',
+      'Deep tissue massage in Windermere, southwest Edmonton for chronic pain and stubborn muscle tension. RMT treatments with direct billing. Book online — open 7 days.',
     intro: [
       'Deep tissue massage uses slow strokes and firm, focused pressure to reach the deeper layers of muscle and connective tissue. It is the treatment of choice for stubborn, long-standing tension — the knots between your shoulder blades, a tight lower back, or legs that never quite recover after training.',
       'Deep pressure should never mean gritting your teeth. Our registered massage therapists work with your feedback throughout the session, adjusting pressure so the treatment stays effective and tolerable.',
