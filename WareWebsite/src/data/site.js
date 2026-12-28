@@ -355,7 +355,7 @@ export const therapists = [
     name: 'Merle A.',
     credentials: 'RMT / MOT',
     female: true,
-    bio: 'Merle is a registered massage therapist and manual osteopathic therapist (RMT / MOT) who blends hands-on massage with a whole-body osteopathic approach. Rather than treating only the spot that hurts, she looks at how your joints, muscles and soft tissue move together to find the real source of your discomfort, then tailors each treatment to your body — from firm deep tissue and therapeutic work to gentle osteopathic techniques. Caring and attentive, Merle checks in throughout every session and adjusts her pressure and methods to keep you comfortable and getting results.',
+    bio: 'Merle graduated as a registered massage therapist from MaKami College in 2021 and, in 2026, completed her manual osteopathic therapist (MOT) training at the Manual Osteopathic College of Canada. She blends hands-on massage with a whole-body osteopathic approach — rather than treating only the spot that hurts, she looks at how your joints, muscles and soft tissue move together to find the real source of your discomfort, then tailors each treatment to your body, from firm deep tissue and therapeutic work to gentle osteopathic techniques. Caring and attentive, Merle checks in throughout every session and adjusts her pressure and methods to keep you comfortable and getting results.',
     specialties: [
       'Deep tissue',
       'Therapeutic massage',
